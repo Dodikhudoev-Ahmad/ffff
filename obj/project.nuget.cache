@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "SQIthwiLd4g=",
+  "success": true,
+  "projectFilePath": "/Users/burble/Desktop/Ahmad/C#/DotNet/Client/Infrastructure/Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/Users/burble/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "/Users/burble/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.0/microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "/Users/burble/.nuget/packages/npgsql/10.0.2/npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
